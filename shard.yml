@@ -1,0 +1,10 @@
+name: ara4198
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Memories with Pets Chronicler — Chronicler for memories with pets with a timeline, described photos, milestones and a look back (ARA 4198, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4198:
+    main: src/main.cr
